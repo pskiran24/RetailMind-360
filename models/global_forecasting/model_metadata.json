@@ -1,0 +1,19 @@
+{
+    "model_name": "Global XGBoost",
+    "model_type": "XGBRegressor",
+    "xgboost_version": "3.2.0",
+    "best_iteration": 247,
+    "training_sample_rows": 281728,
+    "validation_sample_rows": 150926,
+    "number_of_features": 43,
+    "number_of_product_store_series": 30490,
+    "training_period": "2012-01-28 to 2015-01-03",
+    "validation_period": "2015-01-10 to 2015-08-22",
+    "test_period": "2015-08-29 to 2016-04-16",
+    "validation_wape_sample_pct": 38.114983,
+    "test_mae": 3.384272,
+    "test_rmse": 9.62219,
+    "test_wape_pct": 37.089606,
+    "intermittent_test_wape_pct": 67.491139,
+    "created_at": "2026-12-17T10:44:09.183452"
+}

@@ -1,0 +1,36 @@
+{
+    "model_name": "Direct XGBoost 8-week",
+    "horizon": 8,
+    "xgboost_version": "3.2.0",
+    "best_iteration": 73,
+    "training_sample_rows": 281728,
+    "validation_sample_rows": 150926,
+    "number_of_features": 43,
+    "target_transform": "log1p",
+    "inverse_transform": "expm1",
+    "random_seed": 42,
+    "early_stopping_rounds": 30,
+    "training_metrics": {
+        "MAE": 4.7572252424366965,
+        "RMSE": 13.085634942319187,
+        "WAPE (%)": 54.07333427774847
+    },
+    "model_parameters": {
+        "objective": "reg:squarederror",
+        "eval_metric": "mae",
+        "learning_rate": 0.3,
+        "max_depth": 6,
+        "max_bin": 256,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "min_child_weight": 1,
+        "reg_alpha": 0,
+        "reg_lambda": 1,
+        "tree_method": "hist",
+        "device": "cpu",
+        "seed": 42,
+        "nthread": -1
+    },
+    "training_target_end": "2015-01-03",
+    "evaluation_origin": "2015-08-22"
+}

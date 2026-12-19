@@ -1,0 +1,24 @@
+
+# Core application
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.4.6
+plotly==7.2.0
+
+# Data processing and storage
+pyarrow==26.0.1
+pyodbc==5.5.0
+joblib==1.6.0
+
+# Machine learning and forecasting
+scikit-learn==1.9.1
+scipy==1.17.1
+xgboost==3.2.0
+
+# Gemini-powered AI analytics
+google-genai==3.11.1
+python-dotenv==1.2.4
+sqlglot==30.41.0
+
+# Testing
+pytest==9.2.0

@@ -1,0 +1,11 @@
+{
+    "selected_policy": "Hybrid",
+    "formula": "max(forecast_rop, empirical_rop)",
+    "evaluation_windows": 487840,
+    "coverage_percent": 91.9,
+    "average_reorder_point": 35.68,
+    "total_excess_demand_gap": 616670.0,
+    "maximum_excess_demand_gap": 583.0,
+    "lead_time_weeks": 2,
+    "evaluation_method": "Two-week demand-threshold coverage proxy; overlapping evaluation windows"
+}

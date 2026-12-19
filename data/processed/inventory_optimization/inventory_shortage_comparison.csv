@@ -1,0 +1,3 @@
+Policy,Windows_with_shortage,Average_shortage_units_per_window,Total_shortage_gap_units,Maximum_shortage_gap
+Historical demand,83257,1.8257666448015744,890682.0,590.0
+Forecast-error-informed,70478,1.580317317153165,770942.0,583.0

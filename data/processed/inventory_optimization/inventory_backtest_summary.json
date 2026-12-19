@@ -1,0 +1,14 @@
+{
+    "lead_time_weeks": 2,
+    "service_level_target": 0.95,
+    "calibration_weeks": 16,
+    "evaluation_weeks": 17,
+    "evaluation_windows": 487840,
+    "historical_coverage_pct": 82.93,
+    "forecast_informed_coverage_pct": 85.55,
+    "historical_total_excess_demand": 890682,
+    "forecast_total_excess_demand": 770942,
+    "forecast_policy_wins": 7286,
+    "forecast_policy_ties": 18016,
+    "forecast_policy_losses": 5188
+}

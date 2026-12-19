@@ -19,7 +19,8 @@ RetailMind-360 addresses these challenges through five integrated modules:
 - **AI Analytics:** Ask business questions in natural language and retrieve validated SQL-driven insights.
 - **Home:** Centralized navigation and platform overview.
 ## System Architecture
-![alt text](image.png)
+<img width="1754" height="896" alt="RetailMind-360 Architecture Overview" src="https://github.com/user-attachments/assets/c087881f-ef5f-413d-97c4-322f43f41cbd" />
+
 ## 2. Key Features
 
 ### Executive Dashboard
